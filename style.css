@@ -1,0 +1,75 @@
+body {
+  display: flex;
+  justify-content: center;
+  padding-top: 250px;
+}
+.general {
+  display: flex;
+  flex-wrap: wrap;
+}
+.sedan {
+  background-color: hsl(31, 77%, 52%);
+  width: 200px;
+  height: 450px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.suvs {
+  background-color: hsl(184, 100%, 22%);
+  width: 200px;
+  height: 450px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.sedan2,
+.suv2,
+.luxury2 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: hsl(0, 0%, 95%);
+  margin-top: 20px;
+}
+.img1,
+.img2,
+.img3 {
+  margin-top: 45px;
+}
+.p1,.p2,.p3 {
+  color: hsla(0, 0%, 100%, 0.75);
+  Font size: 15px
+}
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+  width: 200px;
+  height: 450px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.learn1,.learn2,.learn3 {
+  margin-top: 75px;
+  padding: 15px;
+  border-radius: 30px;
+  border-color: white;
+  width: 150px;
+  font-size: 15px;
+}
+.learn1 {
+  color: hsl(31, 77%, 52%);
+}
+.learn2 {
+  color: hsl(184, 100%, 22%);
+}
+.learn3 {
+ color: hsl(179, 100%, 13%); 
+}
+@media screen and (max-width: 400px) {
+  .sedan,
+  .suvs,
+  .luxury {
+    border-radius: 10px;
+  }
+}
