@@ -36,9 +36,11 @@ body {
 .img3 {
   margin-top: 45px;
 }
-.p1,.p2,.p3 {
+.p1,
+.p2,
+.p3 {
   color: hsla(0, 0%, 100%, 0.75);
-  Font size: 15px
+  font-size: 17px;
 }
 .luxury {
   background-color: hsl(179, 100%, 13%);
@@ -49,7 +51,9 @@ body {
   padding-left: 50px;
   padding-right: 50px;
 }
-.learn1,.learn2,.learn3 {
+.learn1,
+.learn2,
+.learn3 {
   margin-top: 75px;
   padding: 15px;
   border-radius: 30px;
@@ -64,7 +68,7 @@ body {
   color: hsl(184, 100%, 22%);
 }
 .learn3 {
- color: hsl(179, 100%, 13%); 
+  color: hsl(179, 100%, 13%);
 }
 @media screen and (max-width: 400px) {
   .sedan,
